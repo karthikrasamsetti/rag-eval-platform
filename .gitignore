@@ -1,0 +1,17 @@
+.env
+*.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+chroma_db/
+.deepeval/
+deepeval_cache.json
+.langsmith/
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
+datasets/eval_results/
